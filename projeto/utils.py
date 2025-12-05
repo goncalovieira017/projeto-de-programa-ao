@@ -7,4 +7,5 @@ def read_json(filename):
             return json.load(f)
     return[]
 def save_json(filename,data):
-    with open(filename, 'r', encoding='utf-8') as f:
+    with open(filename, 'w', encoding='utf-8') as f:
+        json.dump(data,f,ensure_ascii=False, indent=2)
