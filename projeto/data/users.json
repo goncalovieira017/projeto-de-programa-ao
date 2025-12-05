@@ -1,0 +1,5 @@
+[
+  {"email":"admin@rentcar.pt", "tipo": "admin", "senha": "1234"},
+  {"email":"cliente1@gmail.com","tipo": "cliente"}
+
+]
