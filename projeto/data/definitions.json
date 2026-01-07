@@ -1,10 +1,8 @@
 {
-  "name": "projeto",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "private": true
+  "max_dias_reserva": 15,
+  "descontos": {
+    "ate_3_dias": 0,
+    "de_4_a_7_dias": 10,
+    "mais_de_7_dias": 20
+  }
 }

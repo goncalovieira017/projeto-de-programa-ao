@@ -15,5 +15,13 @@
   {
     "email": "1",
     "tipo": "cliente"
+  },
+  {
+    "email": "ola@gmail.com",
+    "tipo": "cliente"
+  },
+  {
+    "email": "eu@teste.com",
+    "tipo": "cliente"
   }
 ]

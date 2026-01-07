@@ -1,38 +1,51 @@
+from utils import read_json, save_json
 from client import menu_cliente
-from utils import read_json,save_json
+from admin import menu_admin
 
 
 def login():
-    users= read_json('data/users.json')
-    email=input("enter your email")
-    for user in users:
-        if user['email'] == email:
-            return user, user['tipo']
+    print("\n--- RENT-A-CAR ---")
+    email = input("Email: ").strip()
 
-    new_user = {
-        "email":email,
-        "tipo":"cliente"
-    }
+    users = read_json('data/users.json')
 
+    # Procura utilizador
+    for u in users:
+        if u['email'] == email:
+            if u['tipo'] == 'admin':
+                senha = input("Senha: ")
+                if senha == u['senha']:
+                    return u
+                else:
+                    print("Senha errada.")
+                    return None
+            else:
+                return u
 
-    users.append(new_user)
+    # Cria novo cliente se nao existir
+    print("Conta nova criada.")
+    novo = {"email": email, "tipo": "cliente"}
+    users.append(novo)
     save_json('data/users.json', users)
-    print("conta criada com sucesso!")
-    return new_user, "cliente"
+    return novo
 
 
-def menu_admin(user):
-    print("1. gestao de frota(viaturas")
+def main():
+    while True:
+        user = login()
+        if user:
+            if user['tipo'] == 'cliente':
+                menu_cliente(user)
+            elif user['tipo'] == 'admin':
+                menu_admin(user)
+
+        sair = input("Sair do programa? (S/N): ").upper()
+        if sair == 'S':
+            break
 
 
-while True:
-    current_user, user_type = login()
-    if current_user is None:
-        continue
-    if user_type == 'cliente':
-        menu_cliente(current_user)
-    else:
-        menu_admin(current_user)
+if __name__ == "__main__":
+    main()
 
 
 

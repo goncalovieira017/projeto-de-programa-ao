@@ -1,10 +1,20 @@
-{
-  "name": "projeto",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+[
+  {
+    "email": "cliente1@gmail.com",
+    "matricula": "BB-11-BB",
+    "data_inicio": "2025-02-01",
+    "data_fim": "2025-02-05",
+    "dias": 4,
+    "preco_diario": 50,
+    "total": 180
   },
-  "private": true
-}
+  {
+    "email": "eu@teste.com",
+    "matricula": "AA-00-AA",
+    "data_inicio": "2025-03-10",
+    "data_fim": "2025-03-15",
+    "dias": 6,
+    "preco_diario": 40,
+    "total": 216.0
+  }
+]

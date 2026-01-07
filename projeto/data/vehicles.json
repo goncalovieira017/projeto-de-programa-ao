@@ -1,10 +1,86 @@
-{
-  "name": "projeto",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+[
+  {
+    "matricula": "AA-00-AA",
+    "marca": "Toyota",
+    "modelo": "Yaris",
+    "id_classe": 1,
+    "estado": "ativo"
   },
-  "private": true
-}
+  {
+    "matricula": "BB-11-BB",
+    "marca": "Renault",
+    "modelo": "Clio",
+    "id_classe": 2,
+    "estado": "ativo"
+  },
+  {
+    "matricula": "CC-22-CC",
+    "marca": "Nissan",
+    "modelo": "Qashqai",
+    "id_classe": 3,
+    "estado": "inativo"
+  },
+  {
+    "matricula": "DD-33-DD",
+    "marca": "Fiat",
+    "modelo": "500",
+    "id_classe": 1,
+    "estado": "ativo"
+  },
+  {
+    "matricula": "EE-44-EE",
+    "marca": "Peugeot",
+    "modelo": "208",
+    "id_classe": 2,
+    "estado": "ativo"
+  },
+  {
+    "matricula": "FF-55-FF",
+    "marca": "Kia",
+    "modelo": "Sportage",
+    "id_classe": 3,
+    "estado": "ativo"
+  },
+  {
+    "matricula": "GG-66-GG",
+    "marca": "Mercedes",
+    "modelo": "Vito",
+    "id_classe": 4,
+    "estado": "ativo"
+  },
+  {
+    "matricula": "HH-77-HH",
+    "marca": "VW",
+    "modelo": "Up",
+    "id_classe": 1,
+    "estado": "ativo"
+  },
+  {
+    "matricula": "II-88-II",
+    "marca": "Ford",
+    "modelo": "Focus",
+    "id_classe": 2,
+    "estado": "inativo"
+  },
+  {
+    "matricula": "JJ-99-JJ",
+    "marca": "BMW",
+    "modelo": "X1",
+    "id_classe": 3,
+    "estado": "ativo"
+  },
+  {
+    "matricula": "LL-00-LL",
+    "marca": "VW",
+    "modelo": "Transporter",
+    "id_classe": 4,
+    "estado": "ativo"
+  },
+  {
+    "matricula": "MM-11-MM",
+    "marca": "Citroen",
+    "modelo": "C3",
+    "id_classe": 1,
+    "estado": "ativo"
+  }
+]
